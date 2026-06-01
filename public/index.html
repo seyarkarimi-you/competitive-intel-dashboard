@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Competitive Intelligence Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo-dot"></span>
+        <h1>Competitive Intelligence</h1>
+      </div>
+      <p class="subtitle">Powered by the You.com Search API</p>
+    </header>
+
+    <main>
+      <section class="panel">
+        <form id="search-form">
+          <div class="inputs" id="inputs">
+            <!-- competitor inputs injected here -->
+          </div>
+          <div class="actions">
+            <button type="submit" class="btn btn-primary" id="run-btn">
+              Run Analysis
+            </button>
+            <button type="button" class="btn btn-ghost" id="refresh-btn">
+              Refresh All
+            </button>
+          </div>
+        </form>
+        <p class="hint">
+          Enter up to 5 competitor names. Results are cached for 15 minutes —
+          use <strong>Refresh All</strong> to force a fresh fetch.
+        </p>
+      </section>
+
+      <p id="status" class="status" role="status"></p>
+
+      <section class="grid" id="grid"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
